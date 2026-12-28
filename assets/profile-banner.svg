@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="380" viewBox="0 0 1440 380" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Awais - Mechatronics and robotics</title>
+  <desc id="desc">Blue technical banner with circuit traces and a line-art robotic arm.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset=".55" stop-color="#0b2d59"/>
+      <stop offset="1" stop-color="#143c91"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#48b9ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#48b9ff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#8bdcff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#27a9ff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#27a9ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a8d8ff" stroke-opacity=".08" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.4" fill="#88cfff" fill-opacity=".18"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="380" rx="24" fill="url(#bg)"/>
+  <rect width="1440" height="380" rx="24" fill="url(#grid)"/>
+  <ellipse cx="1120" cy="180" rx="330" ry="250" fill="url(#halo)"/>
+
+  <g fill="none" stroke="#55bfff" stroke-opacity=".38" stroke-width="2">
+    <path d="M730 62h170v30h74m-244 31h120v34h122"/>
+    <path d="M754 251h125v-32h63m-210 66h181v-39h91"/>
+    <path d="M965 58v-25h119m-93 260h141v-30h120"/>
+    <path d="M1320 95h70v56h50m-93 88h65v-34h50"/>
+  </g>
+  <g fill="#76d4ff" filter="url(#glow)">
+    <circle cx="900" cy="62" r="4"/>
+    <circle cx="974" cy="92" r="4"/>
+    <circle cx="962" cy="158" r="4"/>
+    <circle cx="879" cy="251" r="4"/>
+    <circle cx="1183" cy="58" r="4"/>
+    <circle cx="1320" cy="95" r="4"/>
+    <circle cx="1390" cy="239" r="4"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="82" y="87" fill="#75d2ff" font-size="16" font-weight="700" letter-spacing="4">MECHATRONICS / AUTONOMOUS SYSTEMS</text>
+    <text x="78" y="170" fill="#f3f8ff" font-size="62" font-weight="750" letter-spacing="1">MUHAMMAD AWAIS</text>
+    <rect x="82" y="195" width="390" height="3" rx="1.5" fill="url(#beam)"/>
+    <text x="82" y="237" fill="#c5ddff" font-size="22" font-weight="600" letter-spacing="2">ROBOTICS  /  CONTROL  /  EMBEDDED  /  VISION</text>
+    <text x="82" y="286" fill="#82a9d8" font-size="16" letter-spacing="2">SENSE THE WORLD  -  CLOSE THE LOOP  -  BUILD THE REAL THING</text>
+    <text x="82" y="338" fill="#5f85b7" font-family="Consolas, monospace" font-size="13" letter-spacing="2">SYSTEM PROFILE // 01</text>
+  </g>
+
+  <g fill="none" stroke="#c4e7ff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1135 282h170l-18 25h-136z" fill="#0a2140" stroke="#65beff" stroke-width="3"/>
+    <path d="M1162 278v-23l-64-73 69-70 75 29 54 68-46 41" stroke="#8cceff" stroke-width="13"/>
+    <path d="M1162 255l-64-73 69-70 75 29 54 68-46 41" stroke="#163b6c" stroke-width="7"/>
+    <path d="M1210 161l31-31m53 121 20 20m-234-92-28-10m79 133h79" stroke="#8cceff" stroke-width="5"/>
+    <path d="M1318 209l29-14 20 10m-20-10-2-22 17-12" stroke="#a9ddff" stroke-width="6"/>
+    <path d="M1145 307l-8 27m153-27 9 27" stroke="#65beff" stroke-width="6"/>
+    <path d="M1121 337h204" stroke="#65beff" stroke-width="5"/>
+  </g>
+  <g fill="#0c2a51" stroke="#89d4ff" stroke-width="5">
+    <circle cx="1162" cy="255" r="15"/>
+    <circle cx="1098" cy="182" r="15"/>
+    <circle cx="1167" cy="112" r="15"/>
+    <circle cx="1242" cy="141" r="15"/>
+    <circle cx="1296" cy="209" r="15"/>
+  </g>
+  <g fill="#72d2ff" filter="url(#glow)">
+    <circle cx="1162" cy="255" r="4"/>
+    <circle cx="1098" cy="182" r="4"/>
+    <circle cx="1167" cy="112" r="4"/>
+    <circle cx="1242" cy="141" r="4"/>
+    <circle cx="1296" cy="209" r="4"/>
+  </g>
+  <g fill="none" stroke="#75cfff" stroke-opacity=".45" stroke-width="2">
+    <path d="M1070 332a145 145 0 0 1 275-47"/>
+    <path d="M1035 338a180 180 0 0 1 345-66" stroke-dasharray="4 9"/>
+  </g>
+</svg>

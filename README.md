@@ -1,35 +1,120 @@
-# Muhammad Awais
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="Muhammad Awais - Mechatronics, robotics, control systems, embedded hardware, and computer vision" width="100%">
+  <br><br>
+  <a href="https://awaisiology.github.io/awaisiology/">PORTFOLIO</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/awaisiology?tab=repositories">PROJECT ARCHIVE</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="#selected-builds">SELECTED BUILDS</a>
+</div>
 
-Mechatronics engineering student at the University of Engineering & Technology, Peshawar. I work on robotics, control systems, embedded hardware, and computer vision.
+<br>
 
-GitHub: [awaisiology](https://github.com/awaisiology)
+## 01 / System identity
 
-The landing page is [`index.html`](index.html). The site is published at `https://awaisiology.github.io/awaisiology/`.
+I am a **Mechatronics Engineering student at UET Peshawar** (2023-2027), building at the intersection of mechanical design, embedded electronics, control, and computer vision.
 
-## Now
+My favorite problems are physical: sense the world, make a decision, and turn that decision into motion. My current capstone is an autonomous runway rover designed to detect and remove foreign object debris.
 
-- BS Mechatronics Engineering, UET Peshawar (Sep 2023 – Jul 2027) · CGPA 3.46 / 4.00
-- Content Director, Robotics & Automation Society, UET Peshawar
-- Content Head, IEEE Student Branch, UET Peshawar
-- Final-year project: an autonomous rover that detects and removes foreign object debris on runways
+<div align="center">
 
-## Selected work
+| 3.46 / 4.00 | 6-DOF | 25 RULES | 2ND PLACE |
+|:---:|:---:|:---:|:---:|
+| Current CGPA | Robotic arm | Mamdani fuzzy controller | 3 kg line follower |
 
-| Project | What it is |
-| --- | --- |
-| [6-DOF robotic arm](https://github.com/awaisiology/6dof_robotic_arm_simulation_using_matlab) | Forward and inverse kinematics, MATLAB apps, Simulink models, and CAD meshes |
-| [Car-on-beam fuzzy control](https://github.com/awaisiology/fuzzy_logic_based_car_on_beam_position_control_system) | Arduino Uno, dual HC-SR04 sensors, servo, and a MATLAB monitoring GUI |
-| [Sentiment from spoken video](https://github.com/awaisiology/Sentimental-Analysis-Project-) | Labels speech in video as positive, negative, or neutral |
-| Line-following robot | 3 kg autonomous robot with PID control · 2nd place |
-| Real-time detection | YOLOv8 and OpenCV pipeline for live video |
-| Smart home and automatic door | ESP32 / ESP8266 appliance control, and a contactless Arduino door |
+</div>
 
-## Skills
+## 02 / The tech landscape
 
-Python · C++ · MATLAB · Arduino · ESP32 · ESP8266 · Raspberry Pi · YOLOv8 · OpenCV · SolidWorks · CAD · PLC · HMI · IoT
+| SYSTEM LAYER | TOOLS AND METHODS |
+|:--|:--|
+| **Robotics & control** | Kinematics, trajectory generation, PID, fuzzy logic, dynamic-system modeling |
+| **Embedded systems** | Arduino, ESP32, ESP8266, Raspberry Pi, sensors, motors, servos |
+| **AI & perception** | Python, YOLOv8, OpenCV, machine learning, real-time video |
+| **Design & automation** | SolidWorks, CAD, MATLAB, Simulink, PLC ladder logic, HMI, IoT |
+| **Programming** | Python, C++, MATLAB |
 
-## Recognition
+### The systems loop
 
-- 1st — 3D modeling, Technology Innovation Festival 2025
-- 1st — 3D modeling, YouthRoboTech 2024
-- 2nd — line-following robot, 3 kg category
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#102b4c","primaryTextColor":"#eaf2ff","primaryBorderColor":"#3b82f6","lineColor":"#60a5fa","secondaryColor":"#0b1a2e","tertiaryColor":"#12233a"}}}%%
+flowchart LR
+    S["SENSE<br/>Sensors + cameras"] --> P["PERCEIVE<br/>OpenCV + YOLOv8"]
+    P --> D["DECIDE<br/>PID + fuzzy logic"]
+    D --> A["ACTUATE<br/>Embedded hardware"]
+    A --> S
+```
+
+<a id="selected-builds"></a>
+## 03 / Mission log - selected builds
+
+> **RUNWAY FOD ROVER / CAPSTONE IN PROGRESS**<br>
+> An autonomous ground rover concept for airport runways: detect foreign object debris with computer vision, then navigate to remove it. A single system bringing together perception, embedded control, and mechanical design.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/awaisiology/6dof_robotic_arm_simulation_using_matlab">01 / Six-axis robotic arm</a></strong><br>
+      Forward and inverse kinematics, trajectory generation, MATLAB apps, Simulink models, and CAD meshes.<br>
+      <sub>MATLAB / SIMULINK / SOLIDWORKS</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/awaisiology/fuzzy_logic_based_car_on_beam_position_control_system">02 / Car-on-beam control</a></strong><br>
+      Arduino Uno and dual HC-SR04 sensors on a beam-balancing rig, controlled by a 25-rule Mamdani system and monitored in MATLAB.<br>
+      <sub>ARDUINO / FUZZY LOGIC / MATLAB</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>03 / 3 kg line-following robot</strong><br>
+      IR sensing, motor control, and PID tuning for smooth autonomous tracking. Placed second in its competition category.<br>
+      <sub>ARDUINO / PID / IR SENSORS</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>04 / Real-time object detection</strong><br>
+      YOLOv8 and OpenCV pipeline for live video inference on constrained hardware.<br>
+      <sub>PYTHON / YOLOV8 / OPENCV</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>05 / Smart home + automatic door</strong><br>
+      Multi-node appliance control with ESP32 and ESP8266, plus a contactless Arduino door using ultrasonic and IR sensors.<br>
+      <sub>ESP32 / ESP8266 / ARDUINO</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/awaisiology/Sentimental-Analysis-Project-">06 / Sentiment from spoken video</a></strong><br>
+      Video pipeline that classifies speech sentiment as positive, negative, or neutral.<br>
+      <sub>PYTHON / SPEECH / NLP</sub>
+    </td>
+  </tr>
+</table>
+
+## 04 / Engineering transmissions
+
+| WHEN | TRANSMISSION |
+|:--|:--|
+| **2023-2027** | BS Mechatronics Engineering, University of Engineering & Technology, Peshawar. Coursework includes AI, control systems, power electronics, IoT, and robotics. |
+| **Oct 2025-present** | Content Director, Robotics & Automation Society, UET Peshawar |
+| **Aug 2025-present** | Content Head, IEEE Student Branch, UET Peshawar |
+| **2025-present** | Mathematics and physics tutor |
+
+### Competition record
+
+- **1st place** - 3D modeling, Technology Innovation Festival 2025
+- **1st place** - 3D modeling, YouthRoboTech 2024
+- **2nd place** - 3 kg line-following robot
+
+### Selected learning
+
+Industrial Automation (NAVTTC) / AI For Everyone (DeepLearning.AI) / Control Systems Analysis: Modeling of Dynamic Systems (University of Colorado Boulder)
+
+## 05 / Current coordinates
+
+- **Building:** the runway foreign-object-debris rover
+- **Exploring:** robotics, embedded control, computer vision, and industrial automation
+- **On GitHub:** [browse the project archive](https://github.com/awaisiology?tab=repositories)
+
+<div align="center">
+  <sub>DESIGN THE MECHANISM. CLOSE THE LOOP. BUILD THE REAL THING.</sub>
+</div>
