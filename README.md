@@ -2,6 +2,7 @@
 
 Mechatronics engineering student at the University of Engineering & Technology, Peshawar. I work on robotics, control systems, embedded hardware, and computer vision.
 
+GitHub: [awaisiology](https://github.com/awaisiology)
 
 The landing page is [`index.html`](index.html). To publish it, enable GitHub Pages for the `main` branch and the root folder. The site will then be available at `https://awaisiology.github.io/Muhammad-Awais/`.
 
