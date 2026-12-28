@@ -4,7 +4,7 @@ Mechatronics engineering student at the University of Engineering & Technology, 
 
 GitHub: [awaisiology](https://github.com/awaisiology)
 
-The landing page is [`index.html`](index.html). To publish it, enable GitHub Pages for the `main` branch and the root folder. The site will then be available at `https://awaisiology.github.io/Muhammad-Awais/`.
+The landing page is [`index.html`](index.html). The site is published at `https://awaisiology.github.io/awaisiology/`.
 
 ## Now
 
@@ -33,7 +33,3 @@ Python · C++ · MATLAB · Arduino · ESP32 · ESP8266 · Raspberry Pi · YOLOv8
 - 1st — 3D modeling, Technology Innovation Festival 2025
 - 1st — 3D modeling, YouthRoboTech 2024
 - 2nd — line-following robot, 3 kg category
-
-## Note on the GitHub profile
-
-GitHub shows a profile README only from a repository named **awaisiology** (the same as the username), at [github.com/awaisiology](https://github.com/awaisiology). This repository is `Muhammad-Awais`, so this file appears on the repository page. To put the same introduction on the profile, add this README to a public repository named `awaisiology`.
