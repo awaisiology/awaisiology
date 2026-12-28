@@ -100,8 +100,7 @@ footer {
   line-height: 1.05;
 }
 
-.role,
-.place {
+.role {
   margin: 0.35rem 0 0;
   color: var(--muted);
   line-height: 1.35;
@@ -214,11 +213,6 @@ main { padding: var(--pad); max-width: 980px; }
   font-size: 1.15rem;
 }
 
-.stats dd span {
-  color: var(--faint);
-  font-size: 0.85rem;
-}
-
 .block { padding: 3.2rem 0 0.4rem; }
 
 .block h2 {
@@ -239,7 +233,6 @@ main { padding: var(--pad); max-width: 980px; }
 
 .prose p,
 .card p,
-.detail,
 .where {
   color: var(--muted);
 }
@@ -373,8 +366,7 @@ main { padding: var(--pad); max-width: 980px; }
 }
 
 .what { margin: 0.2rem 0 0; font-weight: 560; }
-.where, .detail { margin: 0.15rem 0 0; font-size: 0.95rem; }
-.detail { color: var(--faint); }
+.where { margin: 0.15rem 0 0; font-size: 0.95rem; }
 
 .awards {
   margin: 0.6rem 0 1.4rem;

@@ -12,9 +12,7 @@
 
 ## 01 / System identity
 
-I am a **Mechatronics Engineering student at UET Peshawar** (2023-2027), building at the intersection of mechanical design, embedded electronics, control, and computer vision.
-
-My favorite problems are physical: sense the world, make a decision, and turn that decision into motion. My current capstone is an autonomous runway rover designed to detect and remove foreign object debris.
+I study **Mechatronics Engineering at UET Peshawar** (2023-2027), building robotics, embedded-control, and vision systems. My capstone is an autonomous runway rover for foreign-object detection and removal.
 
 <div align="center">
 
@@ -28,10 +26,10 @@ My favorite problems are physical: sense the world, make a decision, and turn th
 
 | SYSTEM LAYER | TOOLS AND METHODS |
 |:--|:--|
-| **Robotics & control** | Kinematics, trajectory generation, PID, fuzzy logic, dynamic-system modeling |
-| **Embedded systems** | Arduino, ESP32, ESP8266, Raspberry Pi, sensors, motors, servos |
-| **AI & perception** | Python, YOLOv8, OpenCV, machine learning, real-time video |
-| **Design & automation** | SolidWorks, CAD, MATLAB, Simulink, PLC ladder logic, HMI, IoT |
+| **Robotics & control** | Kinematics, PID, fuzzy logic |
+| **Embedded systems** | Arduino, ESP32, ESP8266, Raspberry Pi |
+| **AI & perception** | Python, YOLOv8, OpenCV |
+| **Design & automation** | SolidWorks, CAD, MATLAB, Simulink, PLC, HMI, IoT |
 | **Programming** | Python, C++, MATLAB |
 
 ### The systems loop
@@ -49,7 +47,7 @@ flowchart LR
 ## 03 / Mission log - selected builds
 
 > **RUNWAY FOD ROVER / CAPSTONE IN PROGRESS**<br>
-> An autonomous ground rover concept for airport runways: detect foreign object debris with computer vision, then navigate to remove it. A single system bringing together perception, embedded control, and mechanical design.
+> Autonomous runway debris detection and removal, combining computer vision, embedded control, and mechanical design.
 
 <p align="center">
   <img src="assets/runway-rover.svg" alt="Blue technical illustration of an autonomous runway rover detecting debris" width="100%">
@@ -59,36 +57,36 @@ flowchart LR
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/awaisiology/6dof_robotic_arm_simulation_using_matlab">01 / Six-axis robotic arm</a></strong><br>
-      Forward and inverse kinematics, trajectory generation, MATLAB apps, Simulink models, and CAD meshes.<br>
-      <sub>MATLAB / SIMULINK / SOLIDWORKS</sub>
+      Kinematics and trajectory tools built with MATLAB, Simulink, and CAD.<br>
+      <sub>MATLAB / SIMULINK / CAD</sub>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/awaisiology/fuzzy_logic_based_car_on_beam_position_control_system">02 / Car-on-beam control</a></strong><br>
-      Arduino Uno and dual HC-SR04 sensors on a beam-balancing rig, controlled by a 25-rule Mamdani system and monitored in MATLAB.<br>
+      Arduino-based beam balancing with a 25-rule fuzzy controller and MATLAB monitor.<br>
       <sub>ARDUINO / FUZZY LOGIC / MATLAB</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>03 / 3 kg line-following robot</strong><br>
-      IR sensing, motor control, and PID tuning for smooth autonomous tracking. Placed second in its competition category.<br>
+      PID control; second place in its category.<br>
       <sub>ARDUINO / PID / IR SENSORS</sub>
     </td>
     <td width="50%" valign="top">
       <strong>04 / Real-time object detection</strong><br>
-      YOLOv8 and OpenCV pipeline for live video inference on constrained hardware.<br>
+      Live YOLOv8/OpenCV inference.<br>
       <sub>PYTHON / YOLOV8 / OPENCV</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>05 / Smart home + automatic door</strong><br>
-      Multi-node appliance control with ESP32 and ESP8266, plus a contactless Arduino door using ultrasonic and IR sensors.<br>
+      ESP32/ESP8266 home control and an Arduino automatic door.<br>
       <sub>ESP32 / ESP8266 / ARDUINO</sub>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/awaisiology/Sentimental-Analysis-Project-">06 / Sentiment from spoken video</a></strong><br>
-      Video pipeline that classifies speech sentiment as positive, negative, or neutral.<br>
+      Classifies speech in video as positive, negative, or neutral.<br>
       <sub>PYTHON / SPEECH / NLP</sub>
     </td>
   </tr>
@@ -98,10 +96,9 @@ flowchart LR
 
 | WHEN | TRANSMISSION |
 |:--|:--|
-| **2023-2027** | BS Mechatronics Engineering, University of Engineering & Technology, Peshawar. Coursework includes AI, control systems, power electronics, IoT, and robotics. |
+| **2023-2027** | BS Mechatronics Engineering, UET Peshawar |
 | **Oct 2025-present** | Content Director, Robotics & Automation Society, UET Peshawar |
 | **Aug 2025-present** | Content Head, IEEE Student Branch, UET Peshawar |
-| **2025-present** | Mathematics and physics tutor |
 
 ### Competition record
 
@@ -109,15 +106,9 @@ flowchart LR
 - **1st place** - 3D modeling, YouthRoboTech 2024
 - **2nd place** - 3 kg line-following robot
 
-### Selected learning
-
-Industrial Automation (NAVTTC) / AI For Everyone (DeepLearning.AI) / Control Systems Analysis: Modeling of Dynamic Systems (University of Colorado Boulder)
-
 ## 05 / Current coordinates
 
-- **Building:** the runway foreign-object-debris rover
-- **Exploring:** robotics, embedded control, computer vision, and industrial automation
-- **On GitHub:** [browse the project archive](https://github.com/awaisiology?tab=repositories)
+Building robotics and vision projects; exploring embedded control and industrial automation.
 
 <div align="center">
   <sub>DESIGN THE MECHANISM. CLOSE THE LOOP. BUILD THE REAL THING.</sub>
