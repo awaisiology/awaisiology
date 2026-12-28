@@ -18,9 +18,9 @@ My favorite problems are physical: sense the world, make a decision, and turn th
 
 <div align="center">
 
-| 3.46 / 4.00 | 6-DOF | 25 RULES | 2ND PLACE |
+| 6-DOF | 25 RULES | 2 x 1ST | 2ND PLACE |
 |:---:|:---:|:---:|:---:|
-| Current CGPA | Robotic arm | Mamdani fuzzy controller | 3 kg line follower |
+| Robotic arm | Mamdani fuzzy controller | 3D modeling awards | 3 kg line follower |
 
 </div>
 
@@ -50,6 +50,10 @@ flowchart LR
 
 > **RUNWAY FOD ROVER / CAPSTONE IN PROGRESS**<br>
 > An autonomous ground rover concept for airport runways: detect foreign object debris with computer vision, then navigate to remove it. A single system bringing together perception, embedded control, and mechanical design.
+
+<p align="center">
+  <img src="assets/runway-rover.svg" alt="Blue technical illustration of an autonomous runway rover detecting debris" width="100%">
+</p>
 
 <table>
   <tr>

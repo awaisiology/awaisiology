@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Runway foreign object debris rover concept</title>
+  <desc id="desc">Blue technical illustration of an autonomous rover sensing an object on a runway.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset="1" stop-color="#102f5d"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#55c8ff" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#55c8ff" stop-opacity=".02"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#9dcaff" stroke-opacity=".07"/>
+      <circle cx="0" cy="0" r="1" fill="#9dcaff" fill-opacity=".2"/>
+    </pattern>
+    <filter id="light" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="20" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="20" fill="url(#grid)"/>
+  <path d="M0 290L430 178h405l365 112v70H0z" fill="#091c35" fill-opacity=".85"/>
+  <path d="M0 290L430 178m-308 182 380-182m698 182-380-182m380 182L835 178" fill="none" stroke="#3e78b8" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M0 290h1200M0 322h1200M0 345h1200" fill="none" stroke="#3e78b8" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M540 292l35-87m66 87 17-87m114 87 8-87m190 87-47-87" stroke="#7fbfff" stroke-opacity=".34" stroke-width="3" stroke-dasharray="12 13"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="58" y="70" fill="#76d2ff" font-size="14" font-weight="700" letter-spacing="3">CAPSTONE SYSTEM / 01</text>
+    <text x="58" y="108" fill="#eff7ff" font-size="26" font-weight="700" letter-spacing="1">RUNWAY FOD ROVER</text>
+    <text x="58" y="139" fill="#a9c9ef" font-size="15" letter-spacing="1">SENSE  /  DETECT  /  NAVIGATE  /  CLEAR</text>
+    <text x="58" y="182" fill="#76d2ff" font-family="Consolas, monospace" font-size="13">VISION PIPELINE</text>
+    <text x="58" y="205" fill="#d2e7ff" font-family="Consolas, monospace" font-size="14">YOLOv8 + OpenCV</text>
+    <text x="58" y="245" fill="#76d2ff" font-family="Consolas, monospace" font-size="13">CONTROL LOOP</text>
+    <text x="58" y="268" fill="#d2e7ff" font-family="Consolas, monospace" font-size="14">Embedded + mechanical</text>
+  </g>
+
+  <path d="M657 142L1009 222l-134 67-231-95z" fill="url(#scan)" stroke="#63caff" stroke-opacity=".46" stroke-width="2" stroke-dasharray="7 8"/>
+  <path d="M657 142L1009 222" stroke="#7bdbff" stroke-width="3" stroke-dasharray="3 9" filter="url(#light)"/>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M461 210h263l73 51H417z" fill="#0a2b52" stroke="#67c5ff" stroke-width="4"/>
+    <path d="M500 188h189l35 22H477z" fill="#123d70" stroke="#67c5ff" stroke-width="3"/>
+    <path d="M568 188v-47h92v49" fill="#0d315e" stroke="#8ad7ff" stroke-width="4"/>
+    <rect x="585" y="111" width="59" height="36" rx="7" fill="#103b70" stroke="#8ad7ff" stroke-width="4"/>
+    <circle cx="632" cy="129" r="8" fill="#73d6ff" filter="url(#light)"/>
+    <path d="M603 111v-18h25v18" fill="none" stroke="#8ad7ff" stroke-width="4"/>
+    <path d="M442 260v19m288-19v19" stroke="#72c9ff" stroke-width="7"/>
+    <path d="M418 281h335" stroke="#72c9ff" stroke-width="4"/>
+    <path d="M459 282h279" stroke="#1b568d" stroke-width="10" stroke-dasharray="22 18"/>
+  </g>
+  <g fill="#061427" stroke="#84d6ff" stroke-width="4">
+    <circle cx="467" cy="280" r="24"/>
+    <circle cx="714" cy="280" r="24"/>
+  </g>
+  <g fill="#6bd1ff">
+    <circle cx="467" cy="280" r="7"/>
+    <circle cx="714" cy="280" r="7"/>
+  </g>
+
+  <g transform="translate(976 238)" stroke="#9de3ff" stroke-width="4" stroke-linejoin="round">
+    <path d="M0 17l17-20 21 10-5 23-24 5z" fill="#163e6e"/>
+    <path d="M-13 42h84m-72-12v24m60-24v24" fill="none" stroke-dasharray="5 6"/>
+    <circle cx="18" cy="13" r="3" fill="#b5edff" stroke="none"/>
+  </g>
+  <path d="M977 222h74" stroke="#6bcfff" stroke-width="2" stroke-dasharray="4 5"/>
+  <circle cx="1009" cy="222" r="7" fill="#a5e8ff" filter="url(#light)"/>
+  <g font-family="Consolas, monospace" font-size="12" letter-spacing="1">
+    <text x="1042" y="202" fill="#82d8ff">DETECTED</text>
+    <text x="1056" y="220" fill="#a5c8ef">FOD / TARGET</text>
+  </g>
+
+  <g fill="none" stroke="#5bbfff" stroke-opacity=".54" stroke-width="2">
+    <path d="M775 101h87v25h50"/>
+    <path d="M781 170h60v20h47"/>
+  </g>
+  <g fill="#78d4ff" filter="url(#light)">
+    <circle cx="862" cy="101" r="4"/>
+    <circle cx="841" cy="170" r="4"/>
+  </g>
+</svg>
